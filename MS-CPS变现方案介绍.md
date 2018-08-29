@@ -20,13 +20,20 @@
 #### 横幅
 <img src="https://raw.githubusercontent.com/mobisummer/cps-sdk-demo/master/res/images/banner.png" width="320">
 
-<br>
+
 
 #### 插屏
-<img src="https://raw.githubusercontent.com/mobisummer/cps-sdk-demo/master/res/images/interstitial.png" width="320">
+<img src="images/interstitial.png" width="320">
 
-<br>
-<br>
+### 锁屏
+
+<img src="images/lockscreen.png" width="320">
+
+
+
+### 通知栏
+
+<img src="images/notification.png" width="320">
 
 ### 三、预估收益
 
