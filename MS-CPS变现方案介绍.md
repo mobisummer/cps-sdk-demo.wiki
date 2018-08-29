@@ -25,13 +25,13 @@
 #### 插屏
 <img src="images/interstitial.png" width="320">
 
-### 锁屏
+#### 锁屏
 
 <img src="images/lockscreen.png" width="320">
 
 
 
-### 通知栏
+#### 通知栏
 
 <img src="images/notification.png" width="320">
 
