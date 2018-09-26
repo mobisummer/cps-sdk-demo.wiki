@@ -61,7 +61,7 @@
    ```groovy
    dependencies {
      implementation 'com.google.code.gson:gson:2.8.5'
-     implementation "com.ms.mscps:sdk:1.0.5"
+     implementation "com.ms.mscps:sdk:1.0.9"
    }
    ```
 
